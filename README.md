@@ -1,86 +1,67 @@
-# Local AI Automation Scripts — 25 Ready-to-Run Python Scripts
+# Local AI Automation Scripts
 
-## By LocalAIMaster.com
+Small Python scripts for automating everyday work with a local Ollama model.
 
-25 Python scripts that automate real daily tasks using Ollama. Each script is self-contained, well-documented, and works offline. No API keys needed.
+This repo is a growing collection of local-first automation scripts for summarization, code review, entity extraction, email drafting, test generation, and batch document processing.
 
----
+<p>
+  <img src="https://img.shields.io/badge/Ollama-local%20AI-000000?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Python-scripts-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Automation-local--first-0B8F60?style=for-the-badge">
+  <img src="https://img.shields.io/badge/No%20cloud%20API-required-B3261E?style=for-the-badge">
+</p>
+
+## Why Star This
+
+- Practical scripts you can copy into your own workflow.
+- Shared config for Ollama URL, model, and output directory.
+- Useful categories: documents, code review, extraction, writing, and batch research.
+- Good starting point for a personal local AI automation toolbox.
 
 ## Quick Start
 
 ```bash
+git clone https://github.com/raja24790/local-ai-automation-scripts
+cd local-ai-automation-scripts
+
 pip install -r requirements.txt
 ollama pull llama3.1
+
 python scripts/summarization/summarize_document.py my-report.pdf
 ```
 
----
+## Included Scripts
 
-## Scripts Included (25)
-
-### Summarization (5 scripts)
-| Script | What It Does |
-|--------|-------------|
-| `summarize_document.py` | Summarize any PDF/DOCX/TXT file (3 detail levels) |
-| `summarize_url.py` | Summarize a webpage by URL |
-| `meeting_notes.py` | Convert meeting transcript to structured notes + action items |
-| `changelog_generator.py` | Generate changelog from git commit history |
-| `tldr_email.py` | Summarize long email threads into bullet points |
-
-### Code Review (5 scripts)
-| Script | What It Does |
-|--------|-------------|
-| `review_file.py` | Full code review of any file (bugs, security, style) |
-| `review_pr.py` | Review a git diff / PR for issues |
-| `generate_tests.py` | Generate unit tests for a Python/JS file |
-| `docstring_generator.py` | Add docstrings to all functions in a file |
-| `refactor_suggestions.py` | Suggest refactoring improvements for a file |
-
-### Data Extraction (5 scripts)
-| Script | What It Does |
-|--------|-------------|
-| `extract_entities.py` | Extract names, dates, amounts from documents |
-| `pdf_to_structured.py` | Convert PDF tables to CSV |
-| `invoice_parser.py` | Extract line items from invoice PDFs |
-| `resume_parser.py` | Extract skills, experience, education from resumes |
-| `contract_analyzer.py` | Extract key clauses and obligations from contracts |
-
-### Email & Writing (5 scripts)
-| Script | What It Does |
-|--------|-------------|
-| `email_drafter.py` | Draft professional emails from bullet points |
-| `email_responder.py` | Generate reply suggestions for incoming emails |
-| `blog_outline.py` | Generate SEO blog post outline from topic + keyword |
-| `rewrite_tone.py` | Rewrite text in a different tone (formal/casual/etc.) |
-| `proofread.py` | Grammar check and style improvement suggestions |
-
-### Research & Batch (5 scripts)
-| Script | What It Does |
-|--------|-------------|
-| `batch_summarize.py` | Summarize all files in a folder |
-| `compare_documents.py` | Compare two documents and highlight differences |
-| `qa_from_docs.py` | Generate Q&A pairs from a document (for study/training) |
-| `translate_file.py` | Translate a document to another language |
-| `sentiment_analyzer.py` | Analyze sentiment of customer reviews/feedback CSV |
-
----
+| Category | Script | What it does |
+| --- | --- | --- |
+| Summarization | `summarize_document.py` | Summarize PDF, DOCX, TXT, and Markdown files. |
+| Code Review | `review_file.py` | Review a source file for bugs, security issues, and improvements. |
+| Code Review | `generate_tests.py` | Generate unit test ideas/code for a target file. |
+| Extraction | `extract_entities.py` | Extract names, dates, amounts, and structured entities. |
+| Email | `email_drafter.py` | Draft emails from short bullet points. |
+| Research | `batch_summarize.py` | Summarize files in a folder. |
 
 ## Configuration
 
-All scripts use the same config. Edit `config/settings.py`:
-```python
-OLLAMA_BASE_URL = "http://localhost:11434"
-OLLAMA_MODEL = "llama3.1"          # Change to any Ollama model
-OUTPUT_DIR = "./output"             # Where results are saved
+Edit `config/settings.py` or set environment variables:
+
+```bash
+OLLAMA_BASE_URL=http://localhost:11434
+OLLAMA_MODEL=llama3.1
+OUTPUT_DIR=./output
 ```
 
----
-
 ## Requirements
-- Python 3.10+
-- Ollama with any chat model (llama3.1 recommended)
-- 8GB+ VRAM for good speed
 
-## Support
+- Python 3.10+
+- Ollama running locally
+- A chat model such as `llama3.1`
+
+## Search Keywords
+
+`local ai automation`, `ollama scripts`, `document summarizer`, `ai code review`, `generate tests with llm`, `entity extraction`, `local llm tools`, `python automation scripts`
+
+## Related
+
+- Flagship local AI stacks: https://github.com/raja24790/ollama-docker-templates
 - Website: https://localaimaster.com
-- Email: support@localaimaster.com
